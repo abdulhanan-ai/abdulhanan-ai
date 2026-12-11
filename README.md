@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Abdul Hanan 👋
 
-<!--
-**abdulhanan-ai/abdulhanan-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Okara, interested in Android development, AI tools, and SEO.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 CS student building my portfolio through real projects
+- 📱 Learning Android app development
+- 🤖 Exploring AI tools and automation
+- 🔍 Interested in SEO and digital marketing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+Android development, Git & GitHub, and modern AI workflows.
+
+## My Goal
+To build useful apps, keep improving my skills, and grow as a developer.
