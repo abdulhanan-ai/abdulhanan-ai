@@ -13,3 +13,7 @@ Android development, Git & GitHub, and modern AI workflows.
 
 ## My Goal
 To build useful apps, keep improving my skills, and grow as a developer.
+
+## Featured Project
+
+- 🔍 **[SEO Audit Tool](https://github.com/abdulhanan-ai/seo-audit-tool)** — a web tool that checks a website's on-page SEO and generates an easy-to-read report with a score and improvement suggestions. [Live Demo](https://abdulhanan-ai.github.io/seo-audit-tool/)
