@@ -17,4 +17,4 @@ To build useful apps, keep improving my skills, and grow as a developer.
 ## Featured Projects
 - 🔍 **[SEO Audit Tool](https://github.com/abdulhanan-ai/seo-audit-tool)** — a web tool that checks a website's on-page SEO and gives a score with clear, actionable fixes. [Live Demo](https://abdulhanan-ai.github.io/seo-audit-tool/)
 - 📄 **[ATS Resume Builder](https://github.com/abdulhanan-ai/ats-resume-builder)** — build an ATS-friendly resume with live preview and PDF download, and check how well it matches a job description. [Live Demo](https://abdulhanan-ai.github.io/ats-resume-builder/)
-- 🛡️ **[Link Checker](https://github.com/abdulhanan-ai/link-checker)** — check if a link is safe before you click, with Roman Urdu scam warnings for Pakistani users. [Live Demo](https://abdulhanan-ai.github.io/link-checker/) · [Android APK](https://github.com/abdulhanan-ai/link-checker/releases)
+- 🛡️ **[Link Checker](https://github.com/abdulhanan-ai/link-checker)** — check if a link is safe before you click, with advanced worldwide scam-link detection. [Live Demo](https://abdulhanan-ai.github.io/link-checker/) · [Android APK](https://github.com/abdulhanan-ai/link-checker/releases)
