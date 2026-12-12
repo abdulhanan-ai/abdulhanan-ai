@@ -1,6 +1,6 @@
 # Hi, I'm Abdul Hanan 👋
 
-Computer Science student at the **University of Okara**, building practical web tools and Android apps that solve real problems.
+**Software Engineering student** building practical web tools and Android apps that solve real problems. I enjoy turning ideas into live, working products — including AI-assisted development (vibe coding) with careful testing and verification of every feature.
 
 ## 🚀 Featured Projects
 
@@ -10,12 +10,13 @@ Computer Science student at the **University of Okara**, building practical web 
 
 ## 🛠️ Skills
 
-- **Languages:** HTML, CSS, JavaScript
-- **Mobile:** Android (APK builds)
+- **Languages:** C++, Python, JavaScript
+- **Development:** Web tools, Android apps, AI-assisted development (vibe coding)
 - **Tools:** Git, GitHub, GitHub Pages
-- **Interests:** Web tools, cyber security, SEO, AI tools
+- **Interests:** Cyber security, SEO, AI tools, software engineering
 
 ## 🌱 Currently
 
-- Building and improving my projects one by one
-- Learning modern web development and Android development
+- Building and shipping useful projects one by one
+- Improving my software engineering, web and Android development skills
+- Exploring how AI tools can speed up real product development
