@@ -20,3 +20,4 @@
 - JavaScript, Python and C++
 - Android development
 - Software engineering fundamentals, one project at a time
+📬 **Connect with me on [LinkedIn](https://www.linkedin.com/in/abdul-hanan-428a46329/)**
